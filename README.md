@@ -10,9 +10,7 @@ A Flask and SQLite web quiz application with **Easy** and **Hard** difficulty le
 
 ## How to Run Locally
 1. Install Flask:
-   ```bash
-   pip install flask ```
-   ```bash 
-python app.py ```
- 
-Open http://127.0.0.1:5000 in your browser.
+   `pip install flask`
+2. Run the application:
+   `python app.py`
+3. Open `[http://127.0.0.1:5000](http://127.0.0.1:5000)` in your browser.
